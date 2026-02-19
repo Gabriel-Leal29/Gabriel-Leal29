@@ -7,12 +7,10 @@ Me chamo Gabriel, e atualmente curso Ciência da Computação na UNIFOR-MG. Esto
 
 - HTML5
 - CSS3
-- React
 - Vue.js
 - Vite
 - Bootstrap
 - JavaScript
-- TypeScript
 - Java
 - Spring Boot
 - JPA/Hibernate
