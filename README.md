@@ -29,12 +29,6 @@ Sistema desktop feito em equipe para a enfermaria do UNIFOR-MG, com o objetivo d
 
 `Flutter` `SQLite` `Testes unitários`
 
-### [Gerenciador de Tarefas](https://github.com/Gabriel-Leal29/tarefas-spring)
-
-API REST de tarefas e categorias. A aplicação e o banco sobem juntos com um único comando.
-
-`Java` `Spring Boot` `JPA/Hibernate` `MySQL` `Docker`
-
 ### [XSales](https://github.com/Gabriel-Leal29/xsales)
 
 Ponto de venda mobile que aplica cinco padrões de projeto: Singleton, Facade, Observer, Strategy e Builder.
